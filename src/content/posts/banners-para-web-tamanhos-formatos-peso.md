@@ -7,7 +7,6 @@ category: web
 tags: ["Banners","Imagens","Performance"]
 cover: ../../assets/covers/banners-para-web-tamanhos-formatos-peso.webp
 coverAlt: "Um banner de site em três versões, desktop, tablet e celular, cada uma com a medida em pixels e o peso em KB"
-draft: true
 ---
 
 O banner é a primeira coisa que aparece no site e, quase sempre, o arquivo mais pesado da página. Quando ele é exportado do jeito errado, acontece uma de duas coisas: fica borrado na tela do celular ou deixa o site lento. Às vezes as duas.
