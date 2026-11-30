@@ -80,7 +80,7 @@ Peso é onde a maioria dos banners erra feio. Já vi banner de topo com 3 MB, ex
 | Banner de topo, celular | 100 KB |
 | Banner secundário, no meio da página | 100 KB |
 | Miniatura ou card | 30 KB |
-| Anúncio de display (Google Ads) | 150 KB, limite da plataforma |
+| Anúncio de imagem enviado ao Google Ads | 150 KB, limite da plataforma |
 
 Se o banner passou da meta depois de exportar, tente nesta ordem:
 
@@ -101,6 +101,8 @@ Se o banner for para mídia paga ou para um espaço de anúncio em portal, os ta
 - **970 × 250** (billboard): topo de página em portais.
 
 Nesses formatos o espaço é pequeno, então a regra é ainda mais dura: uma mensagem, um botão e o logo. Se precisa ler duas vezes, tem texto demais.
+
+Dois cuidados se o destino for o Google Ads. Quando você envia o banner pronto, como anúncio de imagem, o limite é de **150 KB por arquivo**, e os formatos aceitos são **JPG, PNG ou GIF sem animação**. O WebP não entra aqui. Já nos anúncios responsivos, em que você envia as imagens soltas e o Google monta as peças, o limite de peso é bem maior, mas vale a mesma meta de leveza deste post.
 
 ## 7. Nome do arquivo também conta
 
