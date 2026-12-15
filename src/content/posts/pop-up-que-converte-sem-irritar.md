@@ -7,7 +7,6 @@ category: crm
 tags: ["Pop-up","CRM","Conversão","UI"]
 cover: ../../assets/covers/pop-up-que-converte-sem-irritar.webp
 coverAlt: "Janela de um site com um pop-up de desconto de 10% e botão de fechar visível, ao lado de um card com as regras de exibição: rolagem de 50%, uma vez por visita e pausa de 14 dias"
-draft: true
 ---
 
 Você abre um site para ler uma coisa e, antes da primeira linha, aparece uma janela pedindo o seu email. Você ainda nem sabe se gosta daquele site. Fecha sem ler e, se o X estiver escondido, fecha a aba.
