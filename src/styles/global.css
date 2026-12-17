@@ -403,6 +403,7 @@ a.chip:hover {
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--chip);
+  transition: border-color .45s ease;
 }
 
 .cover img {
@@ -449,27 +450,32 @@ a.chip:hover {
   text-decoration: none;
 }
 
-.pc-link:hover .cover img {
-  transform: scale(1.03);
+/* hover: a capa fica parada, só a borda acende de leve e o título se sublinha */
+@media (hover: hover) and (pointer: fine) {
+  .pc-link:hover .cover {
+    border-color: var(--muted);
+  }
+
+  .pc-link:hover .pc-title-text {
+    text-decoration-color: currentColor;
+  }
 }
 
-/* sublinhado que se desenha da esquerda para a direita, passando por todas as linhas do título */
+/* sublinhado que aparece suavemente no hover, em todas as linhas do título */
 .pc-title-text {
-  padding-bottom: .08em;
-  background-image: linear-gradient(currentColor, currentColor);
-  background-position: 0 100%;
-  background-repeat: no-repeat;
-  background-size: 0% 1px;
-  transition: background-size .6s var(--ease-out);
+  text-decoration: underline 1.5px;
+  text-decoration-color: transparent;
+  text-underline-offset: .2em;
+  transition: text-decoration-color .4s ease;
 }
 
-.pc-link:hover .pc-title-text,
 .pc-link:focus-visible .pc-title-text {
-  background-size: 100% 1px;
+  text-decoration-color: currentColor;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pc-title-text {
+  .pc-title-text,
+  .cover {
     transition: none;
   }
 }
