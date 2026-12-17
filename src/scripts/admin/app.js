@@ -1,5 +1,5 @@
 /* ============================================================
-   PAINEL DO BLOG — interface
+   PAINEL DO BLOG - interface
    Entrar (conta do Authik) → lista de posts → editor → salvar/publicar.
    O GitHub é o "banco de dados"; quem grava nele é o publicador.
    ============================================================ */

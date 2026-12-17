@@ -54,14 +54,14 @@ A técnica é conhecida como *bulletproof button*. O mesmo botão é escrito dua
 
 ## O que cada parte faz
 
-- **`<!--[if mso]>`** — tudo aqui dentro só aparece no Outlook (`mso` quer dizer Microsoft Office). Os outros programas enxergam um comentário e ignoram.
-- **`v:roundrect`** — desenha um retângulo com cantos arredondados, que é o fundo do botão. O `href` fica no próprio retângulo, então o botão inteiro é clicável.
-- **`arcsize`** — é o arredondamento, em porcentagem da altura. Para cantos de 8px num botão de 48px: 8 ÷ 48 ≈ **17%**.
-- **`stroke="f"`** — tira a borda que o VML desenha por padrão.
-- **`fillcolor`** — a cor de fundo. Use exatamente a mesma cor da versão HTML.
-- **`v-text-anchor:middle`** — centraliza o texto na vertical.
-- **`<w:anchorlock/>`** — impede que o texto seja editado e mantém o clique no botão todo.
-- **`<!--[if !mso]><!-->`** — o contrário: esconde o link HTML do Outlook e mostra para todos os outros.
+- **`<!--[if mso]>`**: tudo aqui dentro só aparece no Outlook (`mso` quer dizer Microsoft Office). Os outros programas enxergam um comentário e ignoram.
+- **`v:roundrect`**: desenha um retângulo com cantos arredondados, que é o fundo do botão. O `href` fica no próprio retângulo, então o botão inteiro é clicável.
+- **`arcsize`**: é o arredondamento, em porcentagem da altura. Para cantos de 8px num botão de 48px: 8 ÷ 48 ≈ **17%**.
+- **`stroke="f"`**: tira a borda que o VML desenha por padrão.
+- **`fillcolor`**: a cor de fundo. Use exatamente a mesma cor da versão HTML.
+- **`v-text-anchor:middle`**: centraliza o texto na vertical.
+- **`<w:anchorlock/>`**: impede que o texto seja editado e mantém o clique no botão todo.
+- **`<!--[if !mso]><!-->`**: o contrário: esconde o link HTML do Outlook e mostra para todos os outros.
 
 ## Dois detalhes que evitam dor de cabeça
 

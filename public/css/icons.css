@@ -1,11 +1,11 @@
 /* ============================================================
-   JOÃO ALBERTO — ÍCONES
+   JOÃO ALBERTO - ÍCONES
    Os mesmos desenhos do Font Awesome Free 6.5.2, embutidos em SVG:
    o site não baixa mais a fonte de ícones (~300 KB). O HTML continua
    igual (<i class="fa-solid fa-arrow-right">); o desenho fica no ::before,
    então botões que estilizam o próprio <i> seguem funcionando.
-   Ícones: Font Awesome Free by @fontawesome — https://fontawesome.com
-   Licença dos ícones: CC BY 4.0 — https://fontawesome.com/license/free
+   Ícones: Font Awesome Free by @fontawesome, https://fontawesome.com
+   Licença dos ícones: CC BY 4.0, https://fontawesome.com/license/free
    ============================================================ */
 
 .fa-solid,
