@@ -91,7 +91,7 @@ const jsonLd = {
       <h1 class="post-title">{title}</h1>
       <p class="post-lead">{description}</p>
       {tags.length > 0 && (
-        <ul class="tags" aria-label="Assuntos" style="margin-top:1.4rem">
+        <ul class="tags" aria-label="Assuntos" style="margin-top:var(--space-6)">
           {tags.map((tag) => <li>{tag}</li>)}
         </ul>
       )}
@@ -103,7 +103,7 @@ const jsonLd = {
           src={cover}
           alt={coverAlt ?? ''}
           widths={[800, 1200, 1600, 2000].filter((w) => w <= cover.width)}
-          sizes="(max-width: 760px) calc(100vw - 2.5rem), 42rem"
+          sizes="(max-width: 767px) calc(100vw - 2.5rem), 42rem"
           quality={85}
           loading="eager"
           fetchpriority="high"
